@@ -1,0 +1,10 @@
+{
+  "client_id": "https://robagwhrume.github.io/character-studio/client-metadata.json",
+  "client_name": "Character Studio",
+  "client_uri": "https://robagwhrume.github.io",
+  "redirect_uris": ["http://localhost:4747/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "application_type": "native",
+  "token_endpoint_auth_method": "none"
+}
